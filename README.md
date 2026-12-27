@@ -1,6 +1,6 @@
 # Awesome Small Business Excel & Google Sheets Formula Templates (2026)
 
-Curated, live-verified **free business templates, formula-powered Excel / Google Sheets workbooks**, and **open-source / free software comparisons** across **6 industries** (**6 playbooks**, updated `2026-12-26`).
+Curated, live-verified **free business templates, formula-powered Excel / Google Sheets workbooks**, and **open-source / free software comparisons** across **6 industries** (**6 playbooks**, updated `2026-12-27`).
 
 - **English Portal & Free `.ZIP` Excel Workbooks**: https://sheets.aichart.work/
 - **中文站（免费自动核算 Excel 台账与行业模板库 / 夸克网盘直存）**: https://excel.aichart.work/
